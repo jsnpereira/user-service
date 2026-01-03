@@ -6,7 +6,7 @@ server:
 
 spring:
   application:
-    name: university-user-service
+    name: user-service
   mvc:
     throw-exception-if-no-handler-found: true
   web:
